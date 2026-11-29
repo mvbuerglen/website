@@ -3,5 +3,5 @@ base = "."
 publish = "dist/"
 command = "pnpm run build"
 
-[environment]
+[build.environment]
 NODE_VERSION = "26"
