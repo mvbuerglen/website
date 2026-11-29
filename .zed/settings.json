@@ -1,0 +1,12 @@
+{
+  "languages": {
+    "Markdown": {
+      "formatter": {
+        "external": {
+          "command": "pnpm",
+          "arguments": ["exec", "biome", "format", "--stdin-file-path", "{buffer_path}"]
+        }
+      }
+    }
+  }
+}
