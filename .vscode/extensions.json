@@ -1,9 +1,3 @@
 {
-  "recommendations": [
-    "astro-build.astro-vscode",
-    "esbenp.prettier-vscode",
-    "antfu.unocss",
-    "csstools.postcss"
-  ],
-  "unwantedRecommendations": []
+  "recommendations": ["biomejs.biome"]
 }
