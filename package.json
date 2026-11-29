@@ -9,13 +9,9 @@
   },
   "license": "Unlicense",
   "private": true,
-  "engines": {
-    "node": ">=24",
-    "pnpm": ">=11 < 12"
-  },
   "scripts": {
     "start": "node --watch server.ts",
-    "generate": "node node_modules/@mastrojs/mastro/src/generator.js --output dist",
+    "generate": "mastro generate --output dist",
     "build": "pnpm check && pnpm generate",
     "check:biome": "biome check",
     "check:tsc": "tsc --noEmit",
@@ -26,12 +22,12 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
-    "@mastrojs/markdown": "jsr:0.2.2",
-    "@mastrojs/mastro": "jsr:0.8.9",
-    "@remix-run/node-fetch-server": "1.0.1",
-    "@tsconfig/node24": "24.0.6",
+    "@mastrojs/markdown": "0.2.5",
+    "@mastrojs/mastro": "0.9.2",
+    "@tsconfig/node26": "^26",
     "@types/node": "^26",
     "sharp": "0.35.5",
+    "srvx": "1.0.8",
     "typescript": "7.0.2"
   },
   "packageManager": "pnpm@11.0.9+sha512.34ce82e6780233cf9cad8685029a8f81d2e06196c5a9bad98879f7424940c6817c4e4524fb7d38b8553ceed48b9758b8ebaf1abd3600c232c4c8cf7366086f38"

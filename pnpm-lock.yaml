@@ -12,23 +12,23 @@ importers:
         specifier: 2.6.8
         version: 2.6.8
       '@mastrojs/markdown':
-        specifier: jsr:0.2.2
-        version: '@jsr/mastrojs__markdown@0.2.2'
+        specifier: 0.2.5
+        version: 0.2.5
       '@mastrojs/mastro':
-        specifier: jsr:0.8.9
-        version: '@jsr/mastrojs__mastro@0.8.9'
-      '@remix-run/node-fetch-server':
-        specifier: 1.0.1
-        version: 1.0.1
-      '@tsconfig/node24':
-        specifier: 24.0.6
-        version: 24.0.6
+        specifier: 0.9.2
+        version: 0.9.2
+      '@tsconfig/node26':
+        specifier: ^26
+        version: 26.0.2
       '@types/node':
         specifier: ^26
         version: 26.6.6
       sharp:
         specifier: 0.35.5
         version: 0.35.5(@types/node@26.6.6)
+      srvx:
+        specifier: 1.0.8
+        version: 1.0.8
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -269,20 +269,17 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@jsr/mastrojs__markdown@0.2.2':
-    resolution: {integrity: sha512-jfweAIdg5DgvrQ1v+Lv13J5rq6TQsfkcfrrxEyAJamXZhygvaBqRN4VbYLZV8RiuQlREQ+07SqLNzycSPqbnMw==, tarball: https://npm.jsr.io/~/11/@jsr/mastrojs__markdown/0.2.2.tgz}
+  '@mastrojs/markdown@0.2.5':
+    resolution: {integrity: sha512-nco6HrFRxDmwW7JOMdP0QNpkj5Y37WivPgDlnWycMwjSE0vk7YQIt+0JAvSjcHY8jIxxAtrnD4bB/WQ5O6Zr1Q==}
+    engines: {node: '>=26'}
 
-  '@jsr/mastrojs__mastro@0.8.9':
-    resolution: {integrity: sha512-61Frq/J1NlqPUAl8Ni62S5eZ6BAUqv4yz+pdbtgK5IJ48bED+tyuBg+UGgZCRUr2jv2K64gKsfwlMO/bLlw/5Q==, tarball: https://npm.jsr.io/~/11/@jsr/mastrojs__mastro/0.8.9.tgz}
+  '@mastrojs/mastro@0.9.2':
+    resolution: {integrity: sha512-kqsOt2jtgO5qazUzMdQc1fKjNABA9mzHL1Ifi6WgbaUCwQ5Qmk0F9YI2/pMCXe/2+79ITB2f1Wzma8uDLaP2Kw==}
+    engines: {node: '>=24'}
+    hasBin: true
 
-  '@jsr/std__yaml@1.1.1':
-    resolution: {integrity: sha512-OLgQ32rFaP5rFMOKorRnlvPgaxyUbd+ORpITxVUY2iy2ROVBtHHIJ4J7vRb7U1pMLorlGJVqCpga3DowyGV+cg==, tarball: https://npm.jsr.io/~/11/@jsr/std__yaml/1.1.1.tgz}
-
-  '@remix-run/node-fetch-server@1.0.1':
-    resolution: {integrity: sha512-g3mcqTVDyg/i/mW4YJVt8N3bkw5zmhC45dqYPqL7O4eohAm8kT7ROxkc7Oo/9xkNjjBh6ijFbkuKgf8bNffnUg==}
-
-  '@tsconfig/node24@24.0.6':
-    resolution: {integrity: sha512-/SK4JuydRQLGSCq7+hbiQ8fdAVR4Suv5EcBvkIAG3zo3GbXQvGoSclz4olL12Ar4OpH8gwGYJ67P4wwQqBRxKw==}
+  '@tsconfig/node26@26.0.2':
+    resolution: {integrity: sha512-RIBSoNGQxUQ8r4hSrEzS6TrUneoKaCuX6BjL4zF3wqttGq2w06zCea4d8P1gRvM/HZyDT1FQJ8trZSyy/63oMg==}
 
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
@@ -493,6 +490,9 @@ packages:
   micromark-util-decode-numeric-character-reference@2.0.2:
     resolution: {integrity: sha512-ccUbYk6CwVdkmCQMyr64dXz42EfHGkPQlBj5p7YVGzq8I7CtjXZJrubAYezf7Rp+bjPseiROqe7G6foFd+lEuw==}
 
+  micromark-util-edit-map@1.0.0:
+    resolution: {integrity: sha512-Pa2ljlsEL6sVwFaYeyrOLSYbQt73JvGbPOYFq+9AElXiSnfI5Q4465RRZ1sHv7lDjDOnGRDDaqPXqClqWK/q1Q==}
+
   micromark-util-encode@2.0.1:
     resolution: {integrity: sha512-c3cVx2y4KqUnwopcO9b/SCdo2O67LwJJ/UyqGfbigahfegL9myoEFoDYZgkT7f36T0bLrM9hZTAaAyH+PCAXjw==}
 
@@ -517,8 +517,8 @@ packages:
   micromark-util-types@2.0.2:
     resolution: {integrity: sha512-Yw0ECSpJoViF1qTU4DC6NwtC4aWGt1EkzaQB8KPPyCRR8z9TWeV0HbEFGTO+ZY1wB22zmxnJqhPyTpOVCpeHTA==}
 
-  micromark@4.0.2:
-    resolution: {integrity: sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==}
+  micromark@4.0.3:
+    resolution: {integrity: sha512-oGYfQzHSG5dOMovQcJ3fyTmZlWAWpi0XA0sJwJs+i6OT88o1+Jtw/8z0CmdowSLxGhhFK89rQ/oXph/wN02PNw==}
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -537,6 +537,11 @@ packages:
       '@types/node':
         optional: true
 
+  srvx@1.0.8:
+    resolution: {integrity: sha512-ngFS/J6St4PJfHRHGjr78xkPPtbyXtdMOLNE4x/XZunEK3OhV7aGUWMHf9WTUEy6wm1U0W4okkd82ZFFWRVQTw==}
+    engines: {node: '>=20.16.0'}
+    hasBin: true
+
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
@@ -547,6 +552,11 @@ packages:
 
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
 
 snapshots:
 
@@ -704,22 +714,18 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@jsr/mastrojs__markdown@0.2.2':
+  '@mastrojs/markdown@0.2.5':
     dependencies:
-      '@jsr/mastrojs__mastro': 0.8.9
-      '@jsr/std__yaml': 1.1.1
-      micromark: 4.0.2
+      '@mastrojs/mastro': 0.9.2
+      micromark: 4.0.3
       micromark-extension-gfm: 3.0.0
+      yaml: 2.9.1
     transitivePeerDependencies:
       - supports-color
 
-  '@jsr/mastrojs__mastro@0.8.9': {}
+  '@mastrojs/mastro@0.9.2': {}
 
-  '@jsr/std__yaml@1.1.1': {}
-
-  '@remix-run/node-fetch-server@1.0.1': {}
-
-  '@tsconfig/node24@24.0.6': {}
+  '@tsconfig/node26@26.0.2': {}
 
   '@types/debug@4.1.13':
     dependencies:
@@ -942,6 +948,10 @@ snapshots:
     dependencies:
       micromark-util-symbol: 2.0.1
 
+  micromark-util-edit-map@1.0.0:
+    dependencies:
+      micromark-util-types: 2.0.2
+
   micromark-util-encode@2.0.1: {}
 
   micromark-util-html-tag-name@2.0.1: {}
@@ -971,7 +981,7 @@ snapshots:
 
   micromark-util-types@2.0.2: {}
 
-  micromark@4.0.2:
+  micromark@4.0.3:
     dependencies:
       '@types/debug': 4.1.13
       debug: 4.4.3
@@ -983,6 +993,7 @@ snapshots:
       micromark-util-chunked: 2.0.1
       micromark-util-combine-extensions: 2.0.1
       micromark-util-decode-numeric-character-reference: 2.0.2
+      micromark-util-edit-map: 1.0.0
       micromark-util-encode: 2.0.1
       micromark-util-normalize-identifier: 2.0.1
       micromark-util-resolve-all: 2.0.1
@@ -1030,6 +1041,8 @@ snapshots:
       '@img/sharp-win32-x64': 0.35.5
       '@types/node': 26.6.6
 
+  srvx@1.0.8: {}
+
   tslib@2.8.1:
     optional: true
 
@@ -1057,3 +1070,5 @@ snapshots:
       '@typescript/typescript-win32-x64': 7.0.2
 
   undici-types@8.9.0: {}
+
+  yaml@2.9.1: {}

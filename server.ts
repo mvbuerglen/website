@@ -1,15 +1,9 @@
-import * as http from "node:http";
-import mastro from "@mastrojs/mastro/server";
-import { createRequestListener } from "@remix-run/node-fetch-server";
+import { createFileRouterApp } from "@mastrojs/mastro/server";
+import { FastResponse, serve } from "srvx";
 
-const port = 8000;
+export const app = createFileRouterApp();
 
-const server = http.createServer(createRequestListener(mastro.fetch));
-
-server.on("error", (e) => {
-  console.error(e);
-});
-
-server.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
-});
+if (import.meta.main) {
+  globalThis.Response = FastResponse;
+  serve({ fetch: app.createHandler(), port: 8000 });
+}

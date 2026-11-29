@@ -1,11 +1,11 @@
-import { getParams, readDir } from "@mastrojs/mastro";
+import { type Handler, readDir } from "@mastrojs/mastro";
 import sharp from "sharp";
 import { sizes } from "#src/images.ts";
 
 const baseDir = "content/images";
 
-export const GET = async (req: Request) => {
-  const { slug } = getParams(req);
+export const GET: Handler = async (_req, ctx) => {
+  const { slug } = ctx.params;
   const [size, name] = slug?.split("/") ?? [];
   if (!size || !name || !(size in sizes)) {
     return new Response(null, { status: 404 });
