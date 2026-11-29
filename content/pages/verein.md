@@ -101,6 +101,11 @@ Markus Arnold | Martin Arnold | Evi Imhof | Christian Simmen, Dirigent
 ### Perkussion
 
 - Markus Arnold
+- Marianne Kess
+
+### Fähnrich
+
+- Hans Marti
 
 </section>
 
