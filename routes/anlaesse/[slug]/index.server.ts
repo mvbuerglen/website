@@ -12,7 +12,9 @@ type AnlassMeta = {
 
 export const GET: Handler = async (_req, ctx) => {
   const { slug } = ctx.params;
-  const { content, meta } = await readMarkdownFile<AnlassMeta>(`content/anlaesse/${slug}.md`);
+  const { content, meta } = await readMarkdownFile<AnlassMeta>(`content/anlaesse/${slug}.md`, {
+    disableCache: true,
+  });
   const localDate = new Date(meta.datum);
   return htmlToResponse(
     Layout({

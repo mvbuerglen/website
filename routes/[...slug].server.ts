@@ -8,6 +8,7 @@ export const { GET, getStaticPaths } = serveMarkdownFolder<{ title?: string; bil
     parse: {
       allowDangerousHtml: true,
     },
+    disableCache: true,
   },
   ({ content, meta }, _req) => {
     return htmlToResponse(

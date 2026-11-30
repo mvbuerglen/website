@@ -6,6 +6,7 @@ import { Layout } from "#components/Layout.ts";
 export const GET = async (_req: Request) => {
   const { content, meta } = await readMarkdownFile<{ title?: string; bild?: string[] }>(
     "content/pages/index.md",
+    { disableCache: true },
   );
   return htmlToResponse(
     Layout({

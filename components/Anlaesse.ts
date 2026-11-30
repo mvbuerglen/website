@@ -23,7 +23,7 @@ export const Anlass = ({ item }: { item: AnlassItem }) => {
     <p class="subtitle">
       <time datetime=${localDate.toISOString()}>${formatDate(localDate)}</time>
     </p>
-    <a href=${`/anlaesse/${item.slug}`} class="overlay-link">
+    <a href=${`/anlaesse/${item.slug}/`} class="overlay-link">
       <h3>${item.meta.title}</h3>
     </a>
     <p>
@@ -34,7 +34,9 @@ export const Anlass = ({ item }: { item: AnlassItem }) => {
 
 export const Anlaesse = async ({ title = "Anlässe", mode, count }: Props) => {
   const now = new Date().toISOString();
-  const items = await readMarkdownFiles<AnlassMeta>("content/anlaesse/*.md");
+  const items = await readMarkdownFiles<AnlassMeta>("content/anlaesse/*.md", {
+    disableCache: true,
+  });
   const cards = items
     .filter(
       (item) =>
