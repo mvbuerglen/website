@@ -17,3 +17,11 @@ export const sizes = {
   medium: scale(original, 1.5),
   small: scale(original, 2.4),
 } satisfies Record<string, ImageSize>;
+
+export const imagePath = (src: string, size: keyof typeof sizes = "large"): string =>
+  `/_images/${size}/${src.toLowerCase().replace(/\/content\/images\//, "")}.webp`;
+
+export const imageSrcset = (src: string): string =>
+  (Object.keys(sizes) as (keyof typeof sizes)[])
+    .map((size) => `${imagePath(src, size)} ${sizes[size].width}w`)
+    .join(", ");

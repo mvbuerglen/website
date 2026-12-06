@@ -293,6 +293,24 @@ section.anlaesse {
     margin-bottom: 1.25em;
   }
 
+  & :where(img) {
+    width: 100%;
+    height: auto;
+  }
+
+  & :where(figure) {
+    margin-block: 1.25em;
+    margin-inline: 0;
+  }
+
+  & :where(figcaption) {
+    margin-top: 0.5em;
+    font-size: 0.875em;
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--theme-color-gray);
+  }
+
   & :is(h1, h2, h3, h4, h5, h6) {
     font-weight: 200;
   }

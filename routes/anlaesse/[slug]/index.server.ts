@@ -1,6 +1,7 @@
 import { readMarkdownFile, readMarkdownFiles } from "@mastrojs/markdown";
 import { type Handler, html, htmlToResponse } from "@mastrojs/mastro";
 import { Layout } from "#components/Layout.ts";
+import { parseMarkdown } from "#src/markdown.ts";
 import { formatDateTime } from "#src/time.ts";
 
 type AnlassMeta = {
@@ -13,6 +14,7 @@ type AnlassMeta = {
 export const GET: Handler = async (_req, ctx) => {
   const { slug } = ctx.params;
   const { content, meta } = await readMarkdownFile<AnlassMeta>(`content/anlaesse/${slug}.md`, {
+    parse: parseMarkdown(),
     disableCache: true,
   });
   const localDate = new Date(meta.datum);

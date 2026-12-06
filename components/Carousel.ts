@@ -1,5 +1,5 @@
 import { html } from "@mastrojs/mastro";
-import { aspectRatio, sizes } from "#src/images.ts";
+import { aspectRatio, imagePath, imageSrcset, sizes } from "#src/images.ts";
 
 interface Props {
   // Image URLs.
@@ -16,22 +16,11 @@ interface ImageProps {
   height?: "auto" | "full";
 }
 
-function imagePath(src: string, size: keyof typeof sizes = "large"): string {
-  const slug = src.toLowerCase().replace(/\/content\/images\//, "");
-  return `/_images/${size}/${slug}.webp`;
-}
-
 export const CoverImage = ({ src, alt = "", height }: ImageProps) => {
   const hClass = height === "full" ? "h-full" : "h-auto";
-  const srcSmall = imagePath(src, "small");
-  const srcMedium = imagePath(src, "medium");
-  const srcLarge = imagePath(src, "large");
   return html`<img
-    src="${srcLarge}"
-    srcset="
-      ${srcSmall} ${sizes.small.width}w,
-      ${srcMedium} ${sizes.medium.width}w,
-      ${srcLarge} ${sizes.large.width}w"
+    src="${imagePath(src)}"
+    srcset="${imageSrcset(src)}"
     alt="${alt}"
     class="wide-image ${hClass}"
     loading="lazy"
