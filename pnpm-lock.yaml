@@ -189,8 +189,8 @@ importers:
         specifier: 2.6.8
         version: 2.6.8
       '@hyzyla/pdfium':
-        specifier: 3.0.0
-        version: 3.0.0
+        specifier: 3.0.1
+        version: 3.0.1
       '@mastrojs/markdown':
         specifier: 0.2.5
         version: 0.2.5
@@ -287,8 +287,8 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@hyzyla/pdfium@3.0.0':
-    resolution: {integrity: sha512-Hw7/Pc/y2f8ZYVNXxAvDiLAV0qJT4+e5HMwbMghra/s2RKXuuWYdR/8ohoD4YwQfTL5UzSNlTtP1LJHip7LiEQ==}
+  '@hyzyla/pdfium@3.0.1':
+    resolution: {integrity: sha512-/SyNGvZh/XVIKRrKtLpAzowo8nLKWXRz3bQ2yJxoHrYsvhkIuW1q2MlmvMqekMtfy7+eAHp5gOHlp2xwGj9niQ==}
     engines: {node: '>=22'}
 
   '@img/colour@1.1.0':
@@ -792,7 +792,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@hyzyla/pdfium@3.0.0': {}
+  '@hyzyla/pdfium@3.0.1': {}
 
   '@img/colour@1.1.0': {}
 
