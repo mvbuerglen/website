@@ -1,0 +1,51 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:best-practices", ":semanticCommits", "customManagers:biomeVersions"],
+  "timezone": "Europe/Zurich",
+  "schedule": ["every weekend on the 2nd week of the month"],
+  "automergeType": "branch",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "automergeType": "branch"
+  },
+  "packageRules": [
+    {
+      "matchDepTypes": ["devDependencies", "packageManager"],
+      "groupName": "devDependencies",
+      "automerge": true
+    },
+    {
+      "matchPackageNames": ["@biomejs/biome"],
+      "groupName": "devDependencies",
+      "automerge": true
+    },
+    {
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
+      "matchCategories": ["ci"],
+      "automerge": true
+    },
+    {
+      "groupName": "mastro",
+      "automerge": true,
+      "matchPackageNames": ["/^@mastrojs\\//"]
+    },
+    {
+      "groupName": "node",
+      "matchPackageNames": ["node", "@types/node"]
+    },
+    {
+      "matchPackageNames": ["node"],
+      "matchUpdateTypes": ["major"],
+      "automerge": true
+    },
+    {
+      "matchPackageNames": ["@types/node"],
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    }
+  ]
+}
