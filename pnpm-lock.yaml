@@ -201,7 +201,7 @@ importers:
         specifier: ^26
         version: 26.0.2
       '@types/node':
-        specifier: ^26
+        specifier: 26.6.11
         version: 26.6.11
       sharp:
         specifier: 0.35.6
